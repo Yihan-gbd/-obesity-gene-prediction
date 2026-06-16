@@ -1,0 +1,13 @@
+# Data — never commit the large .h5ad files
+data/
+*.h5ad
+
+# Generated outputs
+figures/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
